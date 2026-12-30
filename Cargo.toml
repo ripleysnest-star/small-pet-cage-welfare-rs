@@ -1,0 +1,9 @@
+[package]
+name = "small-pet-cage-welfare"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Zero-dependency small-pet cage floor area, volume, and bar-spacing welfare validator."
+homepage = "https://bruxlings.com/pages/cage-checker"
+repository = "https://github.com/ripleysnest-star/small-pet-cage-welfare-rs"
+readme = "README.md"
